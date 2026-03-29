@@ -273,4 +273,4 @@ MIT License
 
 ## 👥 Author
 
-Built for Techfanatics Equipment Limited
+Built by Om Sagar for Techfanatics Equipment Limited
